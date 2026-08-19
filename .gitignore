@@ -1,0 +1,12 @@
+.env
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+data/chroma_db/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db

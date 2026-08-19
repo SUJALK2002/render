@@ -1,0 +1,39 @@
+[
+  {
+    "persona_name": "Salaried Home Buyer",
+    "name": "Rohan Mehta",
+    "employment_type": "Salaried",
+    "monthly_income": 75000,
+    "existing_emi": 8000,
+    "loan_purpose": "Home",
+    "requested_amount": 2000000,
+    "tenure_years": 20,
+    "preferences": [
+      "low EMI"
+    ]
+  },
+  {
+    "persona_name": "EV First-Time Buyer",
+    "name": "Ananya Rao",
+    "employment_type": "Salaried",
+    "monthly_income": 40000,
+    "existing_emi": 2000,
+    "loan_purpose": "EV",
+    "requested_amount": 1200000,
+    "tenure_years": 6,
+    "preferences": [
+      "fast approval"
+    ]
+  },
+  {
+    "persona_name": "Self-Employed Over-Leveraged",
+    "name": "Vikram Nair",
+    "employment_type": "Self-Employed",
+    "monthly_income": 50000,
+    "existing_emi": 18000,
+    "loan_purpose": "Personal",
+    "requested_amount": 900000,
+    "tenure_years": 5,
+    "preferences": []
+  }
+]
